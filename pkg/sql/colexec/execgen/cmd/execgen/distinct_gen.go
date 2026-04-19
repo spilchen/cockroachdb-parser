@@ -38,6 +38,7 @@ import (
 	"github.com/spilchen/cockroachdb-parser/pkg/sql/colexec/execgen"
 	"github.com/spilchen/cockroachdb-parser/pkg/sql/colexecop"
 	"github.com/spilchen/cockroachdb-parser/pkg/sql/colexecerror"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/execinfrapb"
 	"github.com/spilchen/cockroachdb-parser/pkg/sql/sem/tree"
 	"github.com/spilchen/cockroachdb-parser/pkg/sql/types"
 	"github.com/spilchen/cockroachdb-parser/pkg/util/duration"

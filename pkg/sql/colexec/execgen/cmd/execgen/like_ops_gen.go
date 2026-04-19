@@ -37,6 +37,7 @@ import (
 	"regexp"
 
 	"github.com/spilchen/cockroachdb-parser/pkg/col/coldata"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/execinfrapb"
 )
 
 {{range .}}

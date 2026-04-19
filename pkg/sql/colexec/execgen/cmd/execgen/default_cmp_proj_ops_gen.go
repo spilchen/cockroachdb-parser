@@ -30,6 +30,7 @@ import (
 	"github.com/spilchen/cockroachdb-parser/pkg/sql/colexecerror"
 	"github.com/spilchen/cockroachdb-parser/pkg/sql/colexecop"
 	"github.com/spilchen/cockroachdb-parser/pkg/sql/execinfra/execreleasable"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/execinfrapb"
 	"github.com/spilchen/cockroachdb-parser/pkg/sql/sem/tree"
 )
 
