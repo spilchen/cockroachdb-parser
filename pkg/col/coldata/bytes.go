@@ -12,9 +12,9 @@ import (
 	"strings"
 	"unsafe"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/colexecerror"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/types"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/buildutil"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/colexecerror"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/types"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/buildutil"
 	"github.com/cockroachdb/errors"
 )
 

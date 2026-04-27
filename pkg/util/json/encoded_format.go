@@ -9,7 +9,7 @@ import (
 	"bytes"
 	"fmt"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/encoding"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/encoding"
 	"github.com/cockroachdb/errors"
 )
 

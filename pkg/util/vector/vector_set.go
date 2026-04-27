@@ -8,8 +8,8 @@ package vector
 import (
 	"slices"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/buildutil"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/num32"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/buildutil"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/num32"
 	"github.com/cockroachdb/errors"
 )
 

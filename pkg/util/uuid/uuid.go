@@ -18,8 +18,8 @@ import (
 	"math"
 	"time"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/timeutil"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/uint128"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/timeutil"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/uint128"
 	"github.com/cockroachdb/errors"
 	"github.com/cockroachdb/redact"
 )

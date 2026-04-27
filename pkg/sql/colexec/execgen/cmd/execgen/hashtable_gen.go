@@ -11,9 +11,9 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/colexec/execgen"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/colexecerror"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/sem/tree/treecmp"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/colexec/execgen"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/colexecerror"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/sem/tree/treecmp"
 	"github.com/cockroachdb/errors"
 )
 

@@ -6,7 +6,7 @@
 package types
 
 import (
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/oidext"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/oidext"
 	"github.com/cockroachdb/errors"
 	"github.com/lib/pq/oid"
 )

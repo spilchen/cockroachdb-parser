@@ -12,7 +12,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/syncutil"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/syncutil"
 )
 
 // ManualTime is a testing implementation of TimeSource.

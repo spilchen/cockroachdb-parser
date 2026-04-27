@@ -9,12 +9,12 @@ import (
 	"regexp"
 	"time"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgcode"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgerror"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/strutil"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/timeofday"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/timeutil"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/timeutil/pgdate"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgcode"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgerror"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/strutil"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/timeofday"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/timeutil"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/timeutil/pgdate"
 )
 
 var (

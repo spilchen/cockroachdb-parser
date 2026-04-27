@@ -6,7 +6,7 @@
 package pgerror
 
 import (
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgcode"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgcode"
 	"github.com/cockroachdb/errors"
 )
 

@@ -5,7 +5,7 @@
 
 package tree
 
-import "github.com/cockroachdb/cockroachdb-parser/pkg/sql/lexbase"
+import "github.com/spilchen/cockroachdb-parser/pkg/sql/lexbase"
 
 // CommentOnType represents a COMMENT ON TYPE statement.
 type CommentOnType struct {

@@ -9,8 +9,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/security/username"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/types"
+	"github.com/spilchen/cockroachdb-parser/pkg/security/username"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/types"
 )
 
 // GetFloatPrec computes a precision suitable for a call to

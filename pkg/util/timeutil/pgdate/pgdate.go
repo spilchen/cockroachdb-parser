@@ -23,10 +23,10 @@ import (
 	"math"
 	"time"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgcode"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgerror"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/arith"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/timeutil"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgcode"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgerror"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/arith"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/timeutil"
 	"github.com/cockroachdb/errors"
 )
 

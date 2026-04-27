@@ -8,13 +8,13 @@ package parser
 import (
 	"strings"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/parser"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgcode"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgerror"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/sem/plpgsqltree"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/sem/tree"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/types"
-	unimp "github.com/cockroachdb/cockroachdb-parser/pkg/util/errorutil/unimplemented"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/parser"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgcode"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgerror"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/sem/plpgsqltree"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/sem/tree"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/types"
+	unimp "github.com/spilchen/cockroachdb-parser/pkg/util/errorutil/unimplemented"
 	"github.com/cockroachdb/errors"
 )
 

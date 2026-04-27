@@ -21,14 +21,14 @@ import (
 	"unsafe"
 
 	"github.com/cockroachdb/apd/v3"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/keysbase"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/inverted"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgcode"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgerror"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/buildutil"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/deduplicate"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/encoding"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/intsets"
+	"github.com/spilchen/cockroachdb-parser/pkg/keysbase"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/inverted"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgcode"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgerror"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/buildutil"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/deduplicate"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/encoding"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/intsets"
 	"github.com/cockroachdb/errors"
 )
 

@@ -10,9 +10,9 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/keysbase"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/encoding"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/treeprinter"
+	"github.com/spilchen/cockroachdb-parser/pkg/keysbase"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/encoding"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/treeprinter"
 	"github.com/cockroachdb/errors"
 	"github.com/cockroachdb/redact"
 )

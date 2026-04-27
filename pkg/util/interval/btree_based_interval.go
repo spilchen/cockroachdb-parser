@@ -10,7 +10,7 @@ package interval
 import (
 	"sort"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/syncutil"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/syncutil"
 	"github.com/cockroachdb/errors"
 )
 

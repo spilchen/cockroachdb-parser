@@ -12,9 +12,9 @@ import (
 	"unsafe"
 
 	"github.com/cockroachdb/apd/v3"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/inverted"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/encoding"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/syncutil"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/inverted"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/encoding"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/syncutil"
 	"github.com/cockroachdb/errors"
 )
 

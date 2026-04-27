@@ -11,12 +11,12 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/sem/idxtype"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/sem/tree/treecmp"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/sem/tree/treewindow"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/types"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/json"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/pretty"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/sem/idxtype"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/sem/tree/treecmp"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/sem/tree/treewindow"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/types"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/json"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/pretty"
 	"github.com/cockroachdb/errors"
 )
 

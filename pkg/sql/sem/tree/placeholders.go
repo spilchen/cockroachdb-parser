@@ -10,9 +10,9 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgcode"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgerror"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/types"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgcode"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgerror"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/types"
 	"github.com/cockroachdb/redact"
 )
 

@@ -9,11 +9,11 @@ package parser
 import (
 	"go/constant"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/parser"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/parser/statements"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/scanner"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/sem/tree"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/types"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/parser"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/parser/statements"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/scanner"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/sem/tree"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/types"
 	"github.com/cockroachdb/errors"
 )
 

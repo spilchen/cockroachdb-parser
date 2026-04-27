@@ -11,7 +11,7 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/sem/tree/treecmp"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/sem/tree/treecmp"
 )
 
 // selPermutation contains information about which permutation of selection

@@ -6,7 +6,7 @@
 package json
 
 import (
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/metamorphic"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/metamorphic"
 	"github.com/cockroachdb/errors"
 )
 

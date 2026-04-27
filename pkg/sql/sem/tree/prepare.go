@@ -5,7 +5,7 @@
 
 package tree
 
-import "github.com/cockroachdb/cockroachdb-parser/pkg/sql/lexbase"
+import "github.com/spilchen/cockroachdb-parser/pkg/sql/lexbase"
 
 // Prepare represents a PREPARE statement.
 type Prepare struct {

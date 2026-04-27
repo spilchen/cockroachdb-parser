@@ -11,8 +11,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/docs"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgcode"
+	"github.com/spilchen/cockroachdb-parser/pkg/docs"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgcode"
 	"github.com/cockroachdb/errors"
 )
 

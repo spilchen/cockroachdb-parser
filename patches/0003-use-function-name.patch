@@ -12,8 +12,8 @@ index 3b0ac48..5e29921 100644
 --- a/pkg/sql/sem/tree/function_name.go
 +++ b/pkg/sql/sem/tree/function_name.go
 @@ -19,7 +19,6 @@ import (
- 	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgerror"
- 	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/sem/catconstants"
+ 	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgerror"
+ 	"github.com/spilchen/cockroachdb-parser/pkg/sql/sem/catconstants"
  	"github.com/cockroachdb/errors"
 -	"github.com/cockroachdb/redact"
  	"github.com/lib/pq/oid"

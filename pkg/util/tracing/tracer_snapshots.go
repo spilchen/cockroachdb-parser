@@ -12,10 +12,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/settings"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/allstacks"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/timeutil"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/util/tracing/tracingpb"
+	"github.com/spilchen/cockroachdb-parser/pkg/settings"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/allstacks"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/timeutil"
+	"github.com/spilchen/cockroachdb-parser/pkg/util/tracing/tracingpb"
 	"github.com/cockroachdb/errors"
 	"github.com/petermattis/goid"
 )

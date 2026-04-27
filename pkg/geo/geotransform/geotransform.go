@@ -6,12 +6,12 @@
 package geotransform
 
 import (
-	"github.com/cockroachdb/cockroachdb-parser/pkg/geo"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/geo/geopb"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/geo/geoproj"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/geo/geoprojbase"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgcode"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/pgwire/pgerror"
+	"github.com/spilchen/cockroachdb-parser/pkg/geo"
+	"github.com/spilchen/cockroachdb-parser/pkg/geo/geopb"
+	"github.com/spilchen/cockroachdb-parser/pkg/geo/geoproj"
+	"github.com/spilchen/cockroachdb-parser/pkg/geo/geoprojbase"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgcode"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/pgwire/pgerror"
 	"github.com/twpayne/go-geom"
 )
 

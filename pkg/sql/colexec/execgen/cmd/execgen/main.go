@@ -14,8 +14,8 @@ import (
 	"path/filepath"
 	"regexp"
 
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/colexec/execgen"
-	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/colexecerror"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/colexec/execgen"
+	"github.com/spilchen/cockroachdb-parser/pkg/sql/colexecerror"
 	"github.com/cockroachdb/errors"
 	"github.com/cockroachdb/gostdlib/x/tools/imports"
 )
